@@ -1,0 +1,4 @@
+{"step_index":2,"type":"PLANNER_RESPONSE","content":"Compare the sample with the blank."}
+{"step_index":0,"type":"USER_INPUT","content":"<USER_REQUEST>Summarize the synthetic QA run. 保留原始顺序。</USER_REQUEST>"}
+{"step_index":1,"type":"GENERIC","content":"Synthetic tool event for the sample."}
+{"step_index":2,"type":"PLANNER_RESPONSE","content":"Compare the sample with the blank, then flag inconsistent units."}
